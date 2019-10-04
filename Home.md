@@ -1,0 +1,45 @@
+# Documentation
+
+## Installing LanguageTool
+
+The best way to install LanguageTool is via a package manager. One simple command on any platform will take care of things.
+
+### Windows
+
+Use (scoop)[https://scoop.sh].
+
+`scoop install languagetool`
+
+The LanguageTool jar will be installed to ``
+
+### macOS
+
+Use (HomeBrew)[https://brew.sh].
+
+`brew install languagetool`
+
+The LanguageTool server jar will be installed to `/usr/local/opt/languagetool/libexec/languagetool-server.jar`
+
+### Linux
+
+Use (LinuxBrew)[https://docs.brew.sh/Homebrew-on-Linux] (now HomeBrew on Linux).
+
+`brew install languagetool`
+
+The LanguageTool server jar will be installed to `/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server.jar`
+
+## Run a Local LanguageTool Service
+
+If you're like me, and need to have multiple applications use LanguageTool locally, and you don't want multiple LanguageTool services running at the same time, then this is for you.
+
+### Windows
+
+I have no idea yet, but it can't be too hard.
+
+### macOS
+
+There's probably many approaches, but I decided to use a [LaunchAgent](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/DesigningDaemons.html#//apple_ref/doc/uid/10000172i-SW4-SW7) that runs under my account, starts the service when I log in, and stops it when I log out.
+
+### Linux
+
+On my Linux laptop, I created a "Startup Application" that points to `/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server --port 8081`. As with my Mac, LanguageTool runs under my account, starts when I log in, and stops when I log out.
