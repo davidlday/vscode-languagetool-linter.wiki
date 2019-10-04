@@ -12,7 +12,7 @@ Use [scoop](https://scoop.sh).
 scoop install languagetool
 ```
 
-The LanguageTool jar will be installed to ``
+The LanguageTool jar will be installed to `C:\Users\<user>\scoop\apps\languagetool\current\languagetool-server.jar`
 
 ### macOS
 
