@@ -2,11 +2,11 @@
 
 ## Installing LanguageTool
 
-The best way to install LanguageTool is via a package manager. One simple command on any platform will take care of things.
+The best way to install LanguageTool is via a package manager. One simple command on any platform will take care of things. Or, if you prefer to do things manually, you can always download the [latest stable version](https://languagetool.org/download/LanguageTool-stable.zip), unzip wherever you like, and go from there.
 
 ### Windows
 
-Use (scoop)[https://scoop.sh].
+Use [scoop](https://scoop.sh).
 
 ```powershell
 scoop install languagetool
@@ -16,7 +16,7 @@ The LanguageTool jar will be installed to ``
 
 ### macOS
 
-Use (HomeBrew)[https://brew.sh].
+Use [HomeBrew](https://brew.sh).
 
 ```bash
 brew install languagetool
@@ -26,7 +26,7 @@ The LanguageTool server jar will be installed to `/usr/local/opt/languagetool/li
 
 ### Linux
 
-Use (LinuxBrew)[https://docs.brew.sh/Homebrew-on-Linux] (now HomeBrew on Linux).
+Use [LinuxBrew](https://docs.brew.sh/Homebrew-on-Linux) (now HomeBrew on Linux).
 
 ```bash
 brew install languagetool
