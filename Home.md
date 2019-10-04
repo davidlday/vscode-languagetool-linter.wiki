@@ -8,7 +8,9 @@ The best way to install LanguageTool is via a package manager. One simple comman
 
 Use (scoop)[https://scoop.sh].
 
-`scoop install languagetool`
+```powershell
+scoop install languagetool
+```
 
 The LanguageTool jar will be installed to ``
 
@@ -16,7 +18,9 @@ The LanguageTool jar will be installed to ``
 
 Use (HomeBrew)[https://brew.sh].
 
-`brew install languagetool`
+```bash
+brew install languagetool
+```
 
 The LanguageTool server jar will be installed to `/usr/local/opt/languagetool/libexec/languagetool-server.jar`
 
@@ -24,7 +28,9 @@ The LanguageTool server jar will be installed to `/usr/local/opt/languagetool/li
 
 Use (LinuxBrew)[https://docs.brew.sh/Homebrew-on-Linux] (now HomeBrew on Linux).
 
-`brew install languagetool`
+```bash
+brew install languagetool
+```
 
 The LanguageTool server jar will be installed to `/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server.jar`
 
