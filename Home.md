@@ -12,7 +12,9 @@ Use [scoop](https://scoop.sh).
 scoop install languagetool
 ```
 
-The LanguageTool jar will be installed to `C:\Users\<user>\scoop\apps\languagetool\current\languagetool-server.jar`
+The LanguageTool jar will be installed to:
+
+`C:\Users\<user>\scoop\apps\languagetool\current\languagetool-server.jar`
 
 ### macOS
 
@@ -22,7 +24,9 @@ Use [HomeBrew](https://brew.sh).
 brew install languagetool
 ```
 
-The LanguageTool server jar will be installed to `/usr/local/opt/languagetool/libexec/languagetool-server.jar`
+The LanguageTool server jar will be installed to:
+
+`/usr/local/opt/languagetool/libexec/languagetool-server.jar`
 
 ### Linux
 
@@ -32,7 +36,9 @@ Use [LinuxBrew](https://docs.brew.sh/Homebrew-on-Linux) (now HomeBrew on Linux).
 brew install languagetool
 ```
 
-The LanguageTool server jar will be installed to `/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server.jar`
+The LanguageTool server jar will be installed to:
+
+`/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server.jar`
 
 ## Run a Local LanguageTool Service
 
