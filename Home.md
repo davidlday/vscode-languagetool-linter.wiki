@@ -46,6 +46,52 @@ I have no idea yet, but it can't be too hard.
 
 There's probably many approaches, but I decided to use a [LaunchAgent](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/DesigningDaemons.html#//apple_ref/doc/uid/10000172i-SW4-SW7) that runs under my account, starts the service when I log in, and stops it when I log out.
 
+Here's a sample plist file:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>org.languagetool.server.HTTPServer</string>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/languagetool-server</string>
+		<string>--port</string>
+		<string>8081</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+</dict>
+</plist>
+```
+
+You can download mine from [here](https://github.com/davidlday/dotfiles/blob/master/LaunchAgents/org.languagetool.server.HTTPServer.plist) and save it to `~/Library/LaunchAgents/org.languagetool.server.HTTPServer.plist`. Note, the name of the file is important!
+
+Once you have your plist file in place, run:
+
+```bash
+launchctl load ~/Library/LaunchAgents/org.languagetool.server.HTTPServer.plist
+```
+
+Then do:
+
+```bash
+ps -ef|grep languagetool-server
+```
+
+And you should see something like:
+
+```bash
+501 10702     1   0  8:34PM ??         0:46.83 /usr/bin/java -cp /usr/local/Cellar/languagetool/4.7/libexec/languagetool-server.jar org.languagetool.server.HTTPServer
+```
+
+
 ### Linux
 
 On my Linux laptop, I created a "Startup Application" that points to `/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server --port 8081`. As with my Mac, LanguageTool runs under my account, starts when I log in, and stops when I log out.
