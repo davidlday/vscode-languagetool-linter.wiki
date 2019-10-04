@@ -38,7 +38,7 @@ The LanguageTool server jar will be installed to `/home/linuxbrew/.linuxbrew/opt
 
 If you're like me, and need to have multiple applications use LanguageTool locally, and you don't want multiple LanguageTool services running at the same time, then this is for you.
 
-First, make sure you've [installed LanguageTool](https://github.com/davidlday/vscode-languagetool-linter/wiki/Home/_edit#installing-languagetool).
+First, make sure you've [installed LanguageTool](https://github.com/davidlday/vscode-languagetool-linter/wiki#installing-languagetool).
 
 ### Windows
 
