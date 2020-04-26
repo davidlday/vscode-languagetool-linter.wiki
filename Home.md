@@ -104,4 +104,10 @@ And you should see something like:
 
 ### Linux
 
-On my Linux laptop, I created a "Startup Application" that points to `/home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server --port 8081`. As with my Mac, LanguageTool runs under my account, starts when I log in, and stops when I log out.
+On my Linux laptop, I created a "Startup Application" with the following command:
+
+```bash
+java -Xms1G -Xms1G -cp /home/linuxbrew/.linuxbrew/opt/languagetool/libexec/languagetool-server.jar org.languagetool.server.HTTPServer --port 8081
+```
+
+As with my Mac, LanguageTool runs under my account, starts when I log in, and stops when I log out.
