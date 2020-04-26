@@ -2,7 +2,7 @@
 
 ## Installing LanguageTool
 
-The best way to install LanguageTool is via a package manager. One simple command on any platform will take care of things. Or, if you prefer to do things manually, you can always download the [latest stable version](https://languagetool.org/download/LanguageTool-stable.zip), unzip wherever you like, and go from there.
+The best way to install LanguageTool is via a package manager. One simple command on any platform will take care of things. Or, if you prefer to do things manually, you can always download the [latest stable version](https://languagetool.org/download/LanguageTool-stable.zip), unzip wherever you like, and follow the [official instructions](http://wiki.languagetool.org/http-server).
 
 Make sure you have Java installed first. The package managers below can help with that as well.
 
