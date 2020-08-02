@@ -46,7 +46,21 @@ The LanguageTool server jar will be installed to:
 
 If you're like me, and need to have multiple applications use LanguageTool locally, and you don't want multiple LanguageTool services running at the same time, then this is for you.
 
-First, make sure you've [installed LanguageTool](https://github.com/davidlday/vscode-languagetool-linter/wiki#installing-languagetool).
+if you're not using Docker, make sure you've [installed LanguageTool](https://github.com/davidlday/vscode-languagetool-linter/wiki#installing-languagetool).
+
+### Docker
+
+Probably the easiest way to get up and running locally. (Thanks, [@shicolas](https://github.com/shicholas))
+
+You can run a community-supported version of Language Tools with this Docker
+image:
+
+```bash
+docker run --rm -p 8081:8010 silviof/docker-languagetool
+```
+
+This command will run LanguageTools on port 8081 of your localhost, which is the
+default setting to use this plugin.
 
 ### Windows
 
